@@ -78,12 +78,12 @@ def print_summary(rows):
     cond = summarize_by_condition(rows)
     day  = summarize_by_day(rows)
 
-    print("\nBy condition (BUGGY to start):")
+    print("\nBy condition:")
     for k in sorted(cond):
         v = cond[k]
         print(f"  {k:10s}  nt={v['net_trials']:3d}  acc={v['accuracy']:.4f}  rt={v['mean_rt_ms']:.2f} ms")
 
-    print("\nBy day (BUGGY to start):")
+    print("\nBy day:")
     for d in sorted(day):
         v = day[d]
         print(f"  {d}  nt={v['net_trials']:3d}  acc={v['accuracy']:.4f}  rt={v['mean_rt_ms']:.2f} ms")
